@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LydiBest Fashion World — Quality Towels & Socks</title>
+  <body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LydiBest Fashion World — Quality Towels & Socks</title>
+  <style>
+    :root{
+      --blue:#0b63d6; /* primary */
+      --green:#16a34a; /* accent */
+      --white:#ffffff;
+      --muted:#6b7280;
+      --bg:#f8fbff;
+      --card:#ffffff;
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef6ff);color:#0f1724}
+    .container{max-width:var(--max-width);margin:0 auto;padding:20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    p.tag{margin:0;color:var(--muted);font-size:14px}
+
+    nav{display:flex;gap:10px}
+    .nav-link{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--blue);font-weight:600}
+    .nav-link:hover{background:rgba(11,99,214,0.08)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;margin:18px 0}
+    .hero-card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .hero-grid{display:flex;flex-direction:column;gap:12px}
+    .hero h2{color:var(--blue);margin:0}
+    .badge{display:inline-block;background:var(--green);color:var(--white);padding:6px 10px;border-radius:999px;font-weight:700}
+
+    /* Features / Info */
+    .info-row{display:grid;gap:12px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+
+    /* Products */
+    .products{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .product{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;border:1px solid rgba(11,99,214,0.06)}
+    .product img{width:110px;height:110px;object-fit:cover;border-radius:8px}
+    .price{font-weight:800;color:var(--blue)}
+
+    /* Contact */
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6eef8;background:transparent}
+    button.primary{background:var(--blue);color:var(--white);padding:10px 14px;border-radius:10px;border:none;font-weight:700}
+
+    footer{margin-top:22px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive layout */
+    @media(min-width:900px){
+      .hero{grid-template-columns:2fr 1fr}
+      .products{grid-template-columns:repeat(2,1fr)}
+      .info-row{grid-template-columns:2fr 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LB</div>
+        <div>
+          <h1>LydiBest Fashion World</h1>
+          <p class="tag">Quality towels & socks • ₦ prices • No 5 Ejikeme Street, Agbani Road, Enugu State</p>
+        </div>
+      </div>
+
+      <nav>
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#products">Products</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-card hero">
+        <div class="hero-grid">
+          <div>
+            <span class="badge">Open — Serving since 2025</span>
+            <h2>Welcome to LydiBest Fashion World</h2>
+            <p>We sew high-quality towels and socks of all types. We're proud to serve our community from <strong>No 5 Ejikeme Street, Agbani Road, Enugu State</strong>. Our prices are listed in <strong>Naira (₦)</strong>. We have <strong>10 professional workers</strong> and warmly accept as many students as wish to learn and work with us.</p>
+          </div>
+
+          <div style="margin-top:8px">
+            <a class="primary" href="#products">Shop products</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0">Why choose us?</h3>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>High-quality materials and careful stitching</li>
+            <li>Wide selection: bath towels, hand towels, gym towels, dress socks, ankle socks and more</li>
+            <li>Local presence — fast pickups at our Enugu location</li>
+            <li>Training and apprenticeship opportunities for students</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="info-row" style="margin-top:18px">
+        <div class="card" id="products">
+          <h3 style="margin-top:0">Our Products</h3>
+          <div class="products">
+            <article class="product">
+              <img src="https://images.unsplash.com/photo-1544986581-efac024faf62?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Bath towel">
+              <div>
+                <h4 style="margin:0">Premium Bath Towel</h4>
+                <p style="margin:6px 0;color:var(--muted)">Soft, absorbent and durable. Available in multiple sizes and colors.</p>
+                <div class="price">₦3,500</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <img src="https://images.unsplash.com/photo-1600180758890-9f0b1c3a3b94?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Hand towel">
+              <div>
+                <h4 style="margin:0">Hand Towel</h4>
+                <p style="margin:6px 0;color:var(--muted)">Lightweight and quick-drying. Great for kitchens and bathrooms.</p>
+                <div class="price">₦1,200</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Socks">
+              <div>
+                <h4 style="margin:0">Comfort Socks (Pack)</h4>
+                <p style="margin:6px 0;color:var(--muted)">Breathable and snug — packs of 3/5 available.</p>
+                <div class="price">₦800 / pack</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <img src="https://images.unsplash.com/photo-1583803251909-6b1b9b6d0b00?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Sports socks">
+              <div>
+                <h4 style="margin:0">Sports / Gym Socks</h4>
+                <p style="margin:6px 0;color:var(--muted)">Extra cushion and sweat-wicking fabric for athletes.</p>
+                <div class="price">₦1,100</div>
+              </div>
+            </article>
+          </div>
+
+          <p style="margin-top:12px;color:var(--muted)">Want to see more products or request custom orders? Contact us below or visit our shop at the Enugu address.</p>
+        </div>
+
+        <aside class="card" id="about">
+          <h3 style="margin-top:0">About LydiBest</h3>
+          <p style="color:var(--muted)">We are a small, dedicated team focused on delivering excellent textile products. We employ 10 professional workers and actively accept students for training and hands-on experience. If you're a student wanting to learn, we welcome you to apply.</p>
+
+          <h4 style="margin-bottom:6px">Shop details</h4>
+          <p style="margin:0;color:var(--muted)"><strong>Address:</strong> No 5 Ejikeme Street, Agbani Road, Enugu State</p>
+          <p style="margin:6px 0 0;color:var(--muted)"><strong>Currency:</strong> Naira (₦)</p>
+          <p style="margin:6px 0 0;color:var(--muted)"><strong>Team:</strong> 10 professional workers</p>
+        </aside>
+      </section>
+
+      <section class="card" id="contact" style="margin-top:18px">
+        <h3 style="margin-top:0">Contact Us</h3>
+        <p style="color:var(--muted)">Send us a message or drop by the shop. We aim to respond quickly.</p>
+
+        <form id="contactForm">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+          </div>
+          <input type="text" name="subject" placeholder="Subject (e.g., Order, Training, Visit)" required>
+          <textarea name="message" placeholder="Message" required></textarea>
+          <div style="display:flex;gap:8px;align-items:center;justify-content:flex-end">
+            <button class="primary" type="submit">Send message</button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> LydiBest Fashion World — No 5 Ejikeme Street, Agbani Road, Enugu State • Prices in ₦</div>
+    </footer>
+  </div>
+
+  <script>
+    // Insert current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple contact form handler (demo) — replace with real backend integration
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const form = new FormData(this);
+      const data = {
+        name: form.get('name'),
+        email: form.get('email'),
+        subject: form.get('subject'),
+        message: form.get('message')
+      };
+
+      // Demo behaviour: show a friendly confirmation and log to console
+      alert('Thank you, ' + (data.name || 'friend') + '! Your message has been received. We will get back to you soon.');
+      console.log('Contact form submission (demo):', data);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
+
+
+  </body>
+<
+</html>
